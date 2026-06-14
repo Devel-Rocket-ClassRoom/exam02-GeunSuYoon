@@ -1,0 +1,33 @@
+{
+    "mapName": "선더랜드",
+    "mapLevel": 5,
+    "height": 6,
+    "width": 4,
+    "enemy": [
+        {
+            "enemyName": "고블린",
+            "weight": 50
+        },
+        {
+            "enemyName": "루가루",
+            "weight": 20
+        },
+        {
+            "enemyName": "타우 아미",
+            "weight": 30
+        },
+        {
+            "enemyName": "고블린 투척병",
+            "weight": 30
+        },
+        {
+            "enemyName": "힐가브",
+            "weight": 20
+        },
+        {
+            "enemyName": "시가브",
+            "weight": 20
+        }
+    ],
+    "boss": "전격의 키놀"
+}

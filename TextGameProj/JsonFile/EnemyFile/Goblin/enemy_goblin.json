@@ -1,0 +1,93 @@
+{
+    "name": "고블린",
+    "level": 1,
+    "MaxHP": 15.0,
+    "MaxMP": 0.0,
+    "defense": 1.0,
+    "attackDamage": 5.0,
+    "criticalRate": 0.0,
+    "criticalDamage": 0.0,
+    "evasionRate": 0.05,
+    "speed": 5,
+    "type": "goblin",
+    "class": "고블린",
+    "exp": 2,
+    "damageEffect": "None",
+    "damageEffectRate": 0.0,
+    "elementType": "None",
+    "elementRegist": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "itemDrop": [
+        {
+            "itemName": "풍화된 뼈 조각", 
+            "itemType": "other", 
+            "id": 0, 
+            "dropRate": 0.70
+        },
+        {
+            "itemName": "헝겊 조각", 
+            "itemType": "other", 
+            "id": 1, 
+            "dropRate": 0.50
+        },
+        {
+            "itemName": "낡은 가죽", 
+            "itemType": "other", 
+            "id": 2, 
+            "dropRate": 0.30
+        },
+        {
+            "itemName": "녹슨 철 조각", 
+            "itemType": "other", 
+            "id": 3, 
+            "dropRate": 0.10
+        },
+        {
+            "itemName": "하급 체력 회복약", 
+            "itemType": "consum", 
+            "id": 0, 
+            "dropRate": 0.30
+        },
+        {
+            "itemName": "하급 마나 회복약", 
+            "itemType": "consum", 
+            "id": 3, 
+            "dropRate": 0.30
+        },
+        {
+            "itemName": "중급 체력 회복약", 
+            "itemType": "consum", 
+            "id": 1, 
+            "dropRate": 0.10
+        },
+        {
+            "itemName": "중급 마나 회복약", 
+            "itemType": "consum", 
+            "id": 4, 
+            "dropRate": 0.10
+        },
+        {
+            "itemName": "중급 마나 회복약", 
+            "itemType": "consum", 
+            "id": 4, 
+            "dropRate": 0.10
+        },
+        {
+            "itemName": "낡은 가죽 방어구", 
+            "itemType": "equip", 
+            "id": 1, 
+            "dropRate": 0.10
+        },
+        {
+            "itemName": "녹슨 소검", 
+            "itemType": "equip", 
+            "id": 1, 
+            "dropRate": 0.10
+        }
+    ],
+    "goldDrop": 5
+}

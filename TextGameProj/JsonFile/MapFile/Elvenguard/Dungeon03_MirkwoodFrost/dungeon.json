@@ -1,0 +1,25 @@
+{
+    "mapName": "프로스트 머크우드",
+    "mapLevel": 9,
+    "height": 3,
+    "width": 7,
+    "enemy": [
+        {
+            "enemyName": "고블린",
+            "weight": 40
+        },
+        {
+            "enemyName": "루가루",
+            "weight": 30
+        },
+        {
+            "enemyName": "타우 아미",
+            "weight": 30
+        },
+        {
+            "enemyName": "시가브",
+            "weight": 40
+        }
+    ],
+    "boss": "결빙의 케라하"
+}

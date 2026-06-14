@@ -1,0 +1,12 @@
+{
+    "id": -1,
+    "name": "이름",
+    "purchasePrice": -1,
+    "salePrice": -1,
+    "itemType": "타입",
+    "description": "설명",
+    "useMessage": "사용 시 출력 메시지",
+    "healthRestore": -1,
+    "manaRestore": -1,
+    "damageEffectRestore": -1
+}

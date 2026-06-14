@@ -1,0 +1,7 @@
+{
+    "id": -1,
+    "name": "이름",
+    "purchasePrice": -1,
+    "salePrice": -1,
+    "itemType": "타입"
+}

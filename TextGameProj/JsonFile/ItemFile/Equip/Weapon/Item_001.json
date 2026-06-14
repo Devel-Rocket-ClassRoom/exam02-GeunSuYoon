@@ -1,0 +1,23 @@
+{
+    "id": 1,
+    "name": "녹슨 소검",
+    "purchasePrice": 20,
+    "salePrice": 16,
+    "itemType": "equip",
+    "equipType": "Weapon",
+    "equipArmorType": "None",
+    "equipClass": "Slayer",
+    "equipWeaponType": "소검",
+    "itemLevel": 1,
+    "itemHP": 0.0,
+    "itemMP": 0.0,
+    "itemHPRecover": 0.0,
+    "itemMPRecover": 0.0,
+    "itemDefense": 0.0,
+    "itemAttackDamage": 5.0,
+    "itemCriticalDamage": 0.10,
+    "itemCriticalRate": 0.10,
+    "itemEvasion": 0.0,
+    "itemSpeed": 0,
+    "itemSkillDamage": 0.0
+}

@@ -1,0 +1,12 @@
+{
+    "id": 6,
+    "name": "지혈제",
+    "purchasePrice": 50,
+    "salePrice": 40,
+    "itemType": "consum",
+    "description": "출혈 상태를 해제합니다.",
+    "useMessage": "출혈 상태를 해제했다!",
+    "healthRestore": 0,
+    "manaRestore": 0,
+    "damageEffectRestore": 1
+}

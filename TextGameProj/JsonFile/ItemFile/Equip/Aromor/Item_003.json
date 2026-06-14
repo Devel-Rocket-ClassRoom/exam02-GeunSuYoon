@@ -1,0 +1,23 @@
+{
+    "id": 3,
+    "name": "낡은 중갑 방어구",
+    "purchasePrice": 15,
+    "salePrice": 10,
+    "itemType": "equip",
+    "equipType": "Armor",
+    "equipArmorType": "Heavy Armor",
+    "equipClass": "None",
+    "equipWeaponType": "None",
+    "itemLevel": 1,
+    "itemHP": 15.0,
+    "itemMP": 7.0,
+    "itemHPRecover": 0.0,
+    "itemMPRecover": 0.0,
+    "itemDefense": 5.0,
+    "itemAttackDamage": 0.0,
+    "itemCriticalDamage": 0.0,
+    "itemCriticalRate": 0.0,
+    "itemEvasion": 2.0,
+    "itemSpeed": 3,
+    "itemSkillDamage": 0.0
+}

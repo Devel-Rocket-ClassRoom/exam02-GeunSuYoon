@@ -1,0 +1,12 @@
+{
+    "id": 4,
+    "name": "중급 마나 회복약",
+    "purchasePrice": 20,
+    "salePrice": 16,
+    "itemType": "consum",
+    "description": "마나 40을 회복합니다.",
+    "useMessage": "마나 40을 회복했다!",
+    "healthRestore": 0,
+    "manaRestore": 40,
+    "damageEffectRestore": 0
+}

@@ -1,0 +1,123 @@
+{
+    "name": "전격의 키놀",
+    "level": 4,
+    "MaxHP": 30.0,
+    "MaxMP": 0.0,
+    "defense": 1.0,
+    "attackDamage": 20.0,
+    "criticalRate": 0.0,
+    "criticalDamage": 0.0,
+    "evasionRate": 0.05,
+    "speed": 6,
+    "type": "goblin",
+    "class": "전격의 키놀",
+    "exp": 8,
+    "damageEffect": "Shock",
+    "damageEffectRate": 0.1,
+    "elementType": "Light",
+    "elementRegist": [
+        0,
+        0,
+        10,
+        0
+    ],
+    "itemDrop": [
+        {
+            "itemName": "풍화된 뼈 조각", 
+            "itemType": "other", 
+            "id": 0, 
+            "dropRate": 0.70
+        },
+        {
+            "itemName": "헝겊 조각", 
+            "itemType": "other", 
+            "id": 1, 
+            "dropRate": 0.50
+        },
+        {
+            "itemName": "낡은 가죽", 
+            "itemType": "other", 
+            "id": 2, 
+            "dropRate": 0.30
+        },
+        {
+            "itemName": "녹슨 철 조각", 
+            "itemType": "other", 
+            "id": 3, 
+            "dropRate": 0.10
+        },
+        {
+            "itemName": "하급 체력 회복약", 
+            "itemType": "consum", 
+            "id": 0, 
+            "dropRate": 0.30
+        },
+        {
+            "itemName": "중급 체력 회복약", 
+            "itemType": "consum", 
+            "id": 1, 
+            "dropRate": 0.20
+        },
+        {
+            "itemName": "상급 체력 회복약", 
+            "itemType": "consum", 
+            "id": 2, 
+            "dropRate": 0.10
+        },
+        {
+            "itemName": "하급 마나 회복약", 
+            "itemType": "consum", 
+            "id": 3, 
+            "dropRate": 0.30
+        },
+        {
+            "itemName": "중급 마나 회복약", 
+            "itemType": "consum", 
+            "id": 4, 
+            "dropRate": 0.20
+        },
+        {
+            "itemName": "상급 마나 회복약", 
+            "itemType": "consum", 
+            "id": 5, 
+            "dropRate": 0.10
+        },
+        {
+            "itemName": "감전 치료제", 
+            "itemType": "consum", 
+            "id": 8, 
+            "dropRate": 0.10
+        },
+        {
+            "itemName": "낡은 가죽 방어구", 
+            "itemType": "equip", 
+            "id": 1, 
+            "dropRate": 0.25
+        },
+        {
+            "itemName": "낡은 경갑 방어구", 
+            "itemType": "equip",
+            "id": 2, 
+            "dropRate": 0.25
+        },
+        {
+            "itemName": "녹슨 대검", 
+            "itemType": "equip", 
+            "id": 0, 
+            "dropRate": 0.25
+        },
+        {
+            "itemName": "녹슨 소검", 
+            "itemType": "equip", 
+            "id": 1, 
+            "dropRate": 0.25
+        },
+        {
+            "itemName": "녹슨 광검", 
+            "itemType": "equip", 
+            "id": 2, 
+            "dropRate": 0.1
+        }
+    ],
+    "goldDrop": 20
+}

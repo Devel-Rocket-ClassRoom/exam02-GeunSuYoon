@@ -1,0 +1,105 @@
+{
+    "name": "펜릴",
+    "level": 5,
+    "MaxHP": 25.0,
+    "MaxMP": 0.0,
+    "defense": 0.0,
+    "attackDamage": 7.0,
+    "criticalRate": 0.0,
+    "criticalDamage": 0.0,
+    "evasionRate": 0.20,
+    "speed": 3,
+    "type": "lugaru",
+    "class": "펜릴",
+    "exp": 2,
+    "damageEffect": "Poison",
+    "damageEffectRate": 0.2,
+    "elementType": "Shadow",
+    "elementRegist": [
+        0,
+        0,
+        0,
+        10
+    ],
+    "itemDrop": [
+        {
+            "itemName": "풍화된 뼈 조각", 
+            "itemType": "other", 
+            "id": 0, 
+            "dropRate": 0.70
+        },
+        {
+            "itemName": "헝겊 조각", 
+            "itemType": "other", 
+            "id": 1, 
+            "dropRate": 0.50
+        },
+        {
+            "itemName": "낡은 가죽", 
+            "itemType": "other", 
+            "id": 2, 
+            "dropRate": 0.30
+        },
+        {
+            "itemName": "녹슨 철 조각", 
+            "itemType": "other", 
+            "id": 3, 
+            "dropRate": 0.10
+        },
+        {
+            "itemName": "하급 체력 회복약", 
+            "itemType": "consum", 
+            "id": 0, 
+            "dropRate": 0.30
+        },
+        {
+            "itemName": "중급 체력 회복약", 
+            "itemType": "consum", 
+            "id": 1, 
+            "dropRate": 0.20
+        },
+        {
+            "itemName": "상급 체력 회복약", 
+            "itemType": "consum", 
+            "id": 2, 
+            "dropRate": 0.10
+        },
+        {
+            "itemName": "하급 마나 회복약", 
+            "itemType": "consum", 
+            "id": 3, 
+            "dropRate": 0.30
+        },
+        {
+            "itemName": "중급 마나 회복약", 
+            "itemType": "consum", 
+            "id": 4, 
+            "dropRate": 0.20
+        },
+        {
+            "itemName": "상급 마나 회복약", 
+            "itemType": "consum", 
+            "id": 5, 
+            "dropRate": 0.10
+        },
+        {
+            "itemName": "해독제", 
+            "itemType": "consum", 
+            "id": 9, 
+            "dropRate": 0.10
+        },
+        {
+            "itemName": "녹슨 대검", 
+            "itemType": "equip", 
+            "id": 0, 
+            "dropRate": 0.20
+        },
+        {
+            "itemName": "녹슨 소검", 
+            "itemType": "equip", 
+            "id": 1, 
+            "dropRate": 0.20
+        }
+    ],
+    "goldDrop": 25
+}

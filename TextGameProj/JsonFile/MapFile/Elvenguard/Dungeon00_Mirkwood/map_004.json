@@ -1,0 +1,66 @@
+{
+    "mapId": 4,
+    "mapLevel": 3,
+    "height": 5,
+    "rooms": [
+        {
+            "id": 0,
+            "neighbors": [
+                1,
+                2
+            ],
+            "type": "Normal",
+            "x": 0,
+            "y": 4
+        },
+        {
+            "id": 1,
+            "neighbors": [
+                3,
+                0
+            ],
+            "type": "Normal",
+            "x": 0,
+            "y": 3
+        },
+        {
+            "id": 2,
+            "neighbors": [
+                0,
+                4
+            ],
+            "type": "Normal",
+            "x": 1,
+            "y": 4
+        },
+        {
+            "id": 3,
+            "neighbors": [
+                1
+            ],
+            "type": "Boss",
+            "x": 0,
+            "y": 2
+        },
+        {
+            "id": 4,
+            "neighbors": [
+                2,
+                5
+            ],
+            "type": "Normal",
+            "x": 2,
+            "y": 4
+        },
+        {
+            "id": 5,
+            "neighbors": [
+                4
+            ],
+            "type": "Start",
+            "x": 3,
+            "y": 4
+        }
+    ],
+    "width": 4
+}

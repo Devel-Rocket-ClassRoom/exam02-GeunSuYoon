@@ -1,0 +1,15 @@
+{
+    "id": 0,
+    "name": "어퍼 슬래쉬",
+    "level": 1,
+    "coolDown": 3,
+    "HP": 0.0,
+    "MP": 5.0,
+    "type": "Damage",
+    "turnComsun": 0,
+    "damagePer": 1.0,
+    "damageEffect": "None",
+    "damageEffectRate": 0.0,
+    "element": "None",
+    "targetType": "Single"
+}

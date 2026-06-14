@@ -1,0 +1,20 @@
+#pragma once
+
+#include <iostream>
+#include <cstring>
+#include <vector>
+#include <array>
+#include <map>
+#include <unordered_map>
+#include <queue>
+#include <algorithm>
+#include <fstream>
+#include <cstdlib>
+#include <random>
+#include <filesystem>
+#include <iomanip>
+#include <sstream>
+#include <windows.h>
+#include "./json.hpp"
+#include "./MyDefine.h"
+#include "./MyUtill.h"

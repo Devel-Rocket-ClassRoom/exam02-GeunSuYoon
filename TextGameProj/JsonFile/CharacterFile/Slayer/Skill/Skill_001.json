@@ -1,0 +1,15 @@
+{
+    "id": 1,
+    "name": "귀참",
+    "level": 1,
+    "coolDown": 5,
+    "HP": 0.0,
+    "MP": 5.0,
+    "type": "Damage",
+    "turnComsun": 1,
+    "damagePer": 1.1,
+    "damageEffect": "None",
+    "damageEffectRate": 0.0,
+    "element": "Shadow",
+    "targetType": "Single"
+}

@@ -1,0 +1,10 @@
+{
+    "id": -1,
+    "name": "이름",
+    "level": -1,
+    "HP": -1.0,
+    "MP": -1.0,
+    "coolDown": -1,
+    "type": "공격/버프타입",
+    "turnComsun": T/F,
+}

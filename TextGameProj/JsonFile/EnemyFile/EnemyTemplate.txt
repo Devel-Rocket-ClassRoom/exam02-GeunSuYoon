@@ -1,0 +1,39 @@
+{
+    "name": "",
+    "level": -1,
+    "MaxHP": -1.0,
+    "MaxMP": -1.0,
+    "defense": -1.0,
+    "attackDamage": -1.0,
+    "criticalRate": -1.0,
+    "criticalDamage": -1.0,
+    "evasionRate": -1.0,
+    "speed": -1,
+    "type": "",
+    "class": "",
+    "exp": -1,
+    "damageEffect": "None",
+    "damageEffectRate": -0.1,
+    "elementType": -1,
+    "elementRegist": [
+        -1,
+        -1,
+        -1,
+        -1
+    ],
+    "itemDrop": [
+        {
+            "itemName": "", 
+            "itemType": -1, 
+            "id": -1, 
+            "dropRate": -1.0
+        },
+        {
+            "itemName": "", 
+            "itemType": -1, 
+            "id": -1, 
+            "dropRate": -1.0
+        }
+    ],
+    "goldDrop": -1
+}

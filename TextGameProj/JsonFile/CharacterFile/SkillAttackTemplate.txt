@@ -1,0 +1,16 @@
+{
+    "id": -1,
+    "name": "이름",
+    "level": -1,
+    "coolDown": -1,
+    "HP": -1.0,
+    "MP": -1.0,
+    "type": "공격/버프타입",
+    "turnComsun": T/F,
+    
+    "damagePer": -0.1,
+    "damageEffect": "타입",
+    "damageEffectRate": -0.1,
+    "element": "속성",
+    "targetType": "숫자"
+}

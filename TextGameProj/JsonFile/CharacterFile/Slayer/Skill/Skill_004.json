@@ -1,0 +1,15 @@
+{
+    "id": 4,
+    "name": "붕산격",
+    "level": 4,
+    "coolDown": 8,
+    "HP": 5.0,
+    "MP": 10.0,
+    "type": "Damage",
+    "turnComsun": 1,
+    "damagePer": 1.1,
+    "damageEffect": "Bleeding",
+    "damageEffectRate": 0.3,
+    "element": "None",
+    "targetType": "Multi"
+}

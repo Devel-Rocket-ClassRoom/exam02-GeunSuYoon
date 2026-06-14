@@ -1,0 +1,33 @@
+{
+    "mapName": "포이즌 선더랜드",
+    "mapLevel": 7,
+    "height": 5,
+    "width": 5,
+    "enemy": [
+        {
+            "enemyName": "루가루",
+            "weight": 50
+        },
+        {
+            "enemyName": "고블린",
+            "weight": 30
+        },
+        {
+            "enemyName": "타우 아미",
+            "weight": 20
+        },
+        {
+            "enemyName": "고블린 투척병",
+            "weight": 20
+        },
+        {
+            "enemyName": "쿠로가루",
+            "weight": 20
+        },
+        {
+            "enemyName": "시로가루",
+            "weight": 20
+        }
+    ],
+    "boss": "펜릴"
+}

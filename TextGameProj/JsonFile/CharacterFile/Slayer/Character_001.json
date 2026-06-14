@@ -1,0 +1,30 @@
+{
+    "class": "Slayer",
+    "maxHP": 100.0,
+    "maxMP": 50.0,
+    "HPRecorvery": 1.0,
+    "MPRecorvery": 0.5,
+    "defense": 10.0,
+    "attackDamage": 10.0,
+    "criticalRate": 0.10,
+    "criticalDamage": 1.5,
+    "evasionRate": 0.05,
+    "element": [
+        5,
+        5,
+        5,
+        5
+    ],
+    "elementRegist": [
+        5,
+        5,
+        5,
+        5
+    ],
+    "skillDamage": 1.1,
+    "speed": 7,
+    "maxHpPerLevel": 10.0,
+    "maxMpPerLevel": 5.0,
+    "attackDamagePerLevel": 2.0,
+    "defensePerLevel": 1.0
+}

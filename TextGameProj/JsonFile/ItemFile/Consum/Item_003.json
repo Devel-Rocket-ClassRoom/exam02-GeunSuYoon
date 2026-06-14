@@ -1,0 +1,12 @@
+{
+    "id": 3,
+    "name": "하급 마나 회복약",
+    "purchasePrice": 10,
+    "salePrice": 8,
+    "itemType": "consum",
+    "description": "마나 20을 회복합니다.",
+    "useMessage": "마나 20을 회복했다!",
+    "healthRestore": 0,
+    "manaRestore": 20,
+    "damageEffectRestore": 0
+}

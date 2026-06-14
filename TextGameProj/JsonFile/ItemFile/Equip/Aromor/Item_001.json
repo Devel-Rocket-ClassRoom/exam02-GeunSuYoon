@@ -1,0 +1,23 @@
+{
+    "id": 1,
+    "name": "낡은 가죽 방어구",
+    "purchasePrice": 15,
+    "salePrice": 10,
+    "itemType": "equip",
+    "equipType": "Armor",
+    "equipArmorType": "Leather",
+    "equipClass": "None",
+    "equipWeaponType": "None",
+    "itemLevel": 1,
+    "itemHP": 7.0,
+    "itemMP": 5.0,
+    "itemHPRecover": 0.0,
+    "itemMPRecover": 0.0,
+    "itemDefense": 2.0,
+    "itemAttackDamage": 0.0,
+    "itemCriticalDamage": 0.0,
+    "itemCriticalRate": 0.0,
+    "itemEvasion": 4.0,
+    "itemSpeed": 1,
+    "itemSkillDamage": 0.0
+}

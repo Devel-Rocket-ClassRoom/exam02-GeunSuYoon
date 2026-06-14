@@ -1,0 +1,33 @@
+{
+    "mapName": "그락카락",
+    "mapLevel": 11,
+    "height": 8,
+    "width": 3,
+    "enemy": [
+        {
+            "enemyName": "타우 아미",
+            "weight": 30
+        },
+        {
+            "enemyName": "루가루",
+            "weight": 30
+        },
+        {
+            "enemyName": "고블린",
+            "weight": 40
+        },
+        {
+            "enemyName": "타우 비스트",
+            "weight": 20
+        },
+        {
+            "enemyName": "타우 가드",
+            "weight": 20
+        },
+        {
+            "enemyName": "힐가브",
+            "weight": 20
+        }
+    ],
+    "boss": "타우킹 샤우타"
+}

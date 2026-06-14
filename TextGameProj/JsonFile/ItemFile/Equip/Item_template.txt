@@ -1,0 +1,23 @@
+{
+    "id": -1,
+    "name": "이름",
+    "purchasePrice": -1,
+    "salePrice": -1,
+    "itemType": "타입",
+    "equipType": "타입",
+    "equipArmorType": "타입",
+    "equipClass": "타입",
+    "equipWeaponType": "타입",
+    "itemLevel": -1,
+    "itemHP": -1.0,
+    "itemMP": -1.0,
+    "itemHPRecover": -1.0,
+    "itemMPRecover": -1.0,
+    "itemDefense": -1.0,
+    "itemAttackDamage": -1.0,
+    "itemCriticalDamage": -1.0,
+    "itemCriticalRate": -1.0,
+    "itemEvasion": -1.0,
+    "itemSpeed": -1,
+    "itemSkillDamage": -1.0
+}

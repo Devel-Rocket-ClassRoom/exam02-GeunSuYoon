@@ -1,0 +1,23 @@
+{
+    "id": 2,
+    "name": "낡은 경갑 방어구",
+    "purchasePrice": 15,
+    "salePrice": 10,
+    "itemType": "equip",
+    "equipType": "Armor",
+    "equipArmorType": "Light Armor",
+    "equipClass": "None",
+    "equipWeaponType": "None",
+    "itemLevel": 1,
+    "itemHP": 10.0,
+    "itemMP": 5.0,
+    "itemHPRecover": 0.0,
+    "itemMPRecover": 0.0,
+    "itemDefense": 3.0,
+    "itemAttackDamage": 0.0,
+    "itemCriticalDamage": 0.0,
+    "itemCriticalRate": 0.0,
+    "itemEvasion": 3.0,
+    "itemSpeed": 2,
+    "itemSkillDamage": 0.0
+}

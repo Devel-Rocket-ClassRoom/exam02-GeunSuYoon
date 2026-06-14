@@ -1,0 +1,12 @@
+{
+    "id": 7,
+    "name": "화상 치료제",
+    "purchasePrice": 50,
+    "salePrice": 40,
+    "itemType": "consum",
+    "description": "화상 상태를 해제합니다.",
+    "useMessage": "화상 상태를 해제했다!",
+    "healthRestore": 0,
+    "manaRestore": 0,
+    "damageEffectRestore": 2
+}

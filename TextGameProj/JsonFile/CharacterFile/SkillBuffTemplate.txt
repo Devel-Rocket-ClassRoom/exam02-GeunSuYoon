@@ -1,0 +1,20 @@
+{
+    "id": -1,
+    "name": "이름",
+    "level": -1,
+    "coolDown": -1,,
+    "HP": -1.0,
+    "MP": -1.0,
+    "type": "버프",
+    "turnComsun": T/F,
+    
+    "duration": -1,
+    "attackDamage": -0.1,
+    "skillDamage": -0.1,
+    "defense": -1.0,
+    "cirtRate": -0.1,
+    "critDamage": -0.1,
+    "evasionRate": -0.1,
+    "speed": -1,
+    "ShieldRate": -0.1
+}

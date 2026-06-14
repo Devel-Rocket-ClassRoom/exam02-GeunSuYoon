@@ -1,0 +1,21 @@
+{
+    "mapName": "머크우드",
+    "mapLevel": 3,
+    "height": 5,
+    "width": 4,
+    "enemy": [
+        {
+            "enemyName": "고블린",
+            "weight": 50
+        },
+        {
+            "enemyName": "타우 아미",
+            "weight": 20
+        },
+        {
+            "enemyName": "루가루",
+            "weight": 30
+        }
+    ],
+    "boss": "타우 비스트"
+}

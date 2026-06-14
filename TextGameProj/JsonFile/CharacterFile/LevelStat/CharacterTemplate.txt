@@ -1,0 +1,7 @@
+{
+    "class": -1,
+    "maxHpPerLevel": -1.0,
+    "maxMpPerLevel": -1.0,
+    "attackDamagePerLevel": -1.0,
+    "defensePerLevel": -1
+}
