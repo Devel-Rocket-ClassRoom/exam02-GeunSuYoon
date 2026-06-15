@@ -1,0 +1,19 @@
+{
+    "id": 2,
+    "name": "카잔",
+    "level": 2,
+    "coolDown": 10,
+    "HP": 0.0,
+    "MP": 30.0,
+    "type": "Buff",
+    "turnComsun": 0,
+    "duration": 5,
+    "attackDamage": 0.1,
+    "skillDamage": 5.0,
+    "defense": 0.0,
+    "cirtRate": 0.0,
+    "critDamage": 0.0,
+    "evasionRate": 0.0,
+    "speed": 0,
+    "ShieldRate": 0.0
+}
